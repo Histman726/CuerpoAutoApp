@@ -4,6 +4,8 @@
 
 package com.mycompany.cuerpoautoapp;
 
+import com.mycompany.cuerpoautoapp.Utilities.NutricionModule;
+import com.mycompany.cuerpoautoapp.Utilities.RecomendadorDeporteModule;
 import java.util.Scanner;
 
 /**
@@ -18,6 +20,8 @@ public class CuerpoAutoApp {
     static final String YELLOW = "\033[33m";
     static final String RED    = "\033[31m";
     static final String GRAY   = "\033[90m";
+    static final String GREEN  = "\033[32m";
+    static final String PURPLE = "\033[35m";
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
@@ -37,6 +41,8 @@ public class CuerpoAutoApp {
                 case "4" -> { clearScreen(); DeporteModule.mostrar(); pause(sc); }
                 case "5" -> { clearScreen(); LesionesModule.mostrar(); pause(sc); }
                 case "6" -> { clearScreen(); ComparadorModule.mostrar(sc); }
+                case "7" -> { clearScreen(); RecomendadorDeporteModule.mostrar(sc); clearScreen(); printBanner(); }
+                case "8" -> { clearScreen(); NutricionModule.mostrar(sc); clearScreen(); printBanner(); }
                 case "0" -> {
                     System.out.println(CYAN + "\n  ¡Hasta pronto! Recuerda: mantén tu motor en forma. 🏎️" + RESET + "\n");
                     running = false;
@@ -57,12 +63,14 @@ public class CuerpoAutoApp {
         System.out.println(YELLOW + "  [4]" + RESET + " Practicar deporte = Pista de carreras");
         System.out.println(YELLOW + "  [5]" + RESET + " Lesiones = Averías");
         System.out.println(YELLOW + "  [6]" + RESET + " Comparador interactivo");
+        System.out.println(PURPLE + "  [7]" + RESET + " 🏅 Recomendador de deporte y rutina  " + PURPLE + BOLD + "← NUEVO" + RESET);
+        System.out.println(GREEN  + "  [8]" + RESET + " 🥗 Plan nutricional personalizado     " + GREEN  + BOLD + "← NUEVO" + RESET);
         System.out.println(RED    + "  [0]" + RESET + " Salir");
         System.out.println(BOLD   + "  ─────────────────────────────────────────────────────" + RESET);
         System.out.print("  Elige una opción: ");
     }
     
-    static void pause(Scanner sc) {
+    public static void pause(Scanner sc) {
         System.out.print(GRAY + "\n  Presiona ENTER para volver al menú..." + RESET);
         sc.nextLine();
         clearScreen();

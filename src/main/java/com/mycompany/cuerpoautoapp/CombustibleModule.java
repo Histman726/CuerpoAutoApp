@@ -55,7 +55,7 @@ public class CombustibleModule {
         """ + RESET);
     }
 
-    static void printBarra(int valor, int maximo, String color) {
+    public static void printBarra(int valor, int maximo, String color) {
         int barras = (int) ((double) valor / maximo * 20);
         System.out.print(color + "[");
         System.out.print("█".repeat(barras));
