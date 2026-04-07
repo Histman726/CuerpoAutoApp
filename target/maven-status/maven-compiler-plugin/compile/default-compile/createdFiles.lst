@@ -1,5 +1,7 @@
 com\mycompany\cuerpoautoapp\LesionesModule.class
 com\mycompany\cuerpoautoapp\Utilities\NutricionModule$Actividad.class
+com\mycompany\cuerpoautoapp\Utilities\LesionDeportivaModule$Lesion.class
+com\mycompany\cuerpoautoapp\Utilities\LesionDeportivaModule.class
 com\mycompany\cuerpoautoapp\SistemasModule$Analogia.class
 com\mycompany\cuerpoautoapp\Utilities\NutricionModule$PlanNutricional.class
 com\mycompany\cuerpoautoapp\CombustibleModule.class

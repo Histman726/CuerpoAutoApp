@@ -4,6 +4,7 @@
 
 package com.mycompany.cuerpoautoapp;
 
+import com.mycompany.cuerpoautoapp.Utilities.LesionDeportivaModule;
 import com.mycompany.cuerpoautoapp.Utilities.NutricionModule;
 import com.mycompany.cuerpoautoapp.Utilities.RecomendadorDeporteModule;
 import java.util.Scanner;
@@ -43,6 +44,7 @@ public class CuerpoAutoApp {
                 case "6" -> { clearScreen(); ComparadorModule.mostrar(sc); }
                 case "7" -> { clearScreen(); RecomendadorDeporteModule.mostrar(sc); clearScreen(); printBanner(); }
                 case "8" -> { clearScreen(); NutricionModule.mostrar(sc); clearScreen(); printBanner(); }
+                case "9" -> { LesionDeportivaModule.mostrar(sc); }
                 case "0" -> {
                     System.out.println(CYAN + "\n  ¡Hasta pronto! Recuerda: mantén tu motor en forma. 🏎️" + RESET + "\n");
                     running = false;
@@ -65,6 +67,7 @@ public class CuerpoAutoApp {
         System.out.println(YELLOW + "  [6]" + RESET + " Comparador interactivo");
         System.out.println(PURPLE + "  [7]" + RESET + " 🏅 Recomendador de deporte y rutina  " + PURPLE + BOLD + "← NUEVO" + RESET);
         System.out.println(GREEN  + "  [8]" + RESET + " 🥗 Plan nutricional personalizado     " + GREEN  + BOLD + "← NUEVO" + RESET);
+        System.out.println(RED    + "  [9]" + RESET + " 🏥 Lesiones deportivas y remedios      " + RED    + BOLD + "← NUEVO" + RESET);
         System.out.println(RED    + "  [0]" + RESET + " Salir");
         System.out.println(BOLD   + "  ─────────────────────────────────────────────────────" + RESET);
         System.out.print("  Elige una opción: ");
@@ -77,16 +80,16 @@ public class CuerpoAutoApp {
         printBanner();
     }
     
-    static void clearScreen() {
+    public static void clearScreen() {
         System.out.print("\033[H\033[2J");
         System.out.flush();
     }
 
-    static void printBanner() {
+    public static void printBanner() {
         System.out.println(CYAN + BOLD + """
                 
           ╔══════════════════════════════════════════════════════════╗
-          ║       🏃  CUERPO HUMANO  vs  🚗  AUTOMÓVIL  🏃          ║
+          ║       🏃  CUERPO HUMANO  vs  ?  AUTOMÓVIL  🏃          ║
           ║        Una analogía del acondicionamiento físico         ║
           ╚══════════════════════════════════════════════════════════╝
         """ + RESET);
