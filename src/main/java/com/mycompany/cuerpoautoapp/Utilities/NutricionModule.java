@@ -3,8 +3,6 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
 package com.mycompany.cuerpoautoapp.Utilities;
-
-import com.mycompany.cuerpoautoapp.CombustibleModule;
 import com.mycompany.cuerpoautoapp.CuerpoAutoApp;
 import java.util.Scanner;
 
@@ -98,7 +96,7 @@ public class NutricionModule {
         try {
             int idx = Integer.parseInt(sc.nextLine().trim()) - 1;
             if (idx >= 0 && idx < objetivos.length) objetivo = objetivos[idx];
-        } catch (NumberFormatException ignored) {}
+        } catch (Exception ignored) {}
 
         // Calcular calorías
         double tdee = perfil.tmb() * actividad.factor;

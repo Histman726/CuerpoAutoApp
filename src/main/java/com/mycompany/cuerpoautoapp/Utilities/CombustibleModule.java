@@ -2,7 +2,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package com.mycompany.cuerpoautoapp;
+package com.mycompany.cuerpoautoapp.Utilities;
 
 /**
  *
@@ -15,7 +15,6 @@ public class CombustibleModule {
     static final String YELLOW = "\033[33m";
     static final String GREEN  = "\033[32m";
     static final String GRAY   = "\033[90m";
-    
     
     record Combustible(String nutriente, String tipo, String equivalente, String rol, int octanaje) {}
 
@@ -55,7 +54,7 @@ public class CombustibleModule {
         """ + RESET);
     }
 
-    public static void printBarra(int valor, int maximo, String color) {
+    static void printBarra(int valor, int maximo, String color) {
         int barras = (int) ((double) valor / maximo * 20);
         System.out.print(color + "[");
         System.out.print("█".repeat(barras));

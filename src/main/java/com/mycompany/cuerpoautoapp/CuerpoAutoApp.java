@@ -36,20 +36,14 @@ public class CuerpoAutoApp {
             String input = sc.nextLine().trim();
 
             switch (input) {
-                case "1" -> { clearScreen(); SistemasModule.mostrar(); pause(sc); }
-                case "2" -> { clearScreen(); CombustibleModule.mostrar(); pause(sc); }
-                case "3" -> { clearScreen(); AcondicionamientoModule.mostrar(); pause(sc); }
-                case "4" -> { clearScreen(); DeporteModule.mostrar(); pause(sc); }
-                case "5" -> { clearScreen(); LesionesModule.mostrar(); pause(sc); }
-                case "6" -> { clearScreen(); ComparadorModule.mostrar(sc); }
-                case "7" -> { clearScreen(); RecomendadorDeporteModule.mostrar(sc); clearScreen(); printBanner(); }
-                case "8" -> { clearScreen(); NutricionModule.mostrar(sc); clearScreen(); printBanner(); }
-                case "9" -> { LesionDeportivaModule.mostrar(sc); }
+                case "1" -> { clearScreen(); RecomendadorDeporteModule.mostrar(sc); clearScreen(); printBanner(); }
+                case "2" -> { clearScreen(); NutricionModule.mostrar(sc); clearScreen(); printBanner(); }
+                case "3" -> { LesionDeportivaModule.mostrar(sc); }
                 case "0" -> {
-                    System.out.println(CYAN + "\n  ¡Hasta pronto! Recuerda: mantén tu motor en forma. 🏎️" + RESET + "\n");
+                    System.out.println(CYAN + "\n  ¡Hasta pronto! Recuerda mantener tu cuerpo activo y saludable. 💪" + RESET + "\n");
                     running = false;
                 }
-                default  -> System.out.println(RED + "  Opción inválida. Intenta de nuevo.\n" + RESET);
+                default -> System.out.println(RED + "  Opción inválida. Intenta de nuevo.\n" + RESET);
             }
         }
 
@@ -59,16 +53,10 @@ public class CuerpoAutoApp {
     
     static void printMenu() {
         System.out.println(BOLD + "  ── MENÚ PRINCIPAL ─────────────────────────────────────" + RESET);
-        System.out.println(YELLOW + "  [1]" + RESET + " Sistemas estructurales");
-        System.out.println(YELLOW + "  [2]" + RESET + " Energía y combustible");
-        System.out.println(YELLOW + "  [3]" + RESET + " Acondicionamiento físico = Mantenimiento");
-        System.out.println(YELLOW + "  [4]" + RESET + " Practicar deporte = Pista de carreras");
-        System.out.println(YELLOW + "  [5]" + RESET + " Lesiones = Averías");
-        System.out.println(YELLOW + "  [6]" + RESET + " Comparador interactivo");
-        System.out.println(PURPLE + "  [7]" + RESET + " 🏅 Recomendador de deporte y rutina  " + PURPLE + BOLD + "← NUEVO" + RESET);
-        System.out.println(GREEN  + "  [8]" + RESET + " 🥗 Plan nutricional personalizado     " + GREEN  + BOLD + "← NUEVO" + RESET);
-        System.out.println(RED    + "  [9]" + RESET + " 🏥 Lesiones deportivas y remedios      " + RED    + BOLD + "← NUEVO" + RESET);
-        System.out.println(RED    + "  [0]" + RESET + " Salir");
+        System.out.println(PURPLE + "  [1]" + RESET + " 🏅 Recomendador de deporte y rutina");
+        System.out.println(GREEN  + "  [2]" + RESET + " 🥗 Plan nutricional personalizado");
+        System.out.println(RED    + "  [3]" + RESET + " 🏥 Lesiones deportivas, remedios y especialistas");
+        System.out.println(GRAY   + "  [0]" + RESET + " Salir");
         System.out.println(BOLD   + "  ─────────────────────────────────────────────────────" + RESET);
         System.out.print("  Elige una opción: ");
     }
@@ -89,7 +77,7 @@ public class CuerpoAutoApp {
         System.out.println(CYAN + BOLD + """
                 
           ╔══════════════════════════════════════════════════════════╗
-          ║       🏃  CUERPO HUMANO  vs  ?  AUTOMÓVIL  🏃          ║
+          ║       🏃  CUERPO HUMANO  vs  🚗  AUTOMÓVIL  🏃          ║
           ║        Una analogía del acondicionamiento físico         ║
           ╚══════════════════════════════════════════════════════════╝
         """ + RESET);
