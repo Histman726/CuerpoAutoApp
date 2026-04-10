@@ -1,10 +1,14 @@
+com\mycompany\cuerpoautoapp\Utilities\ExploradorDeportesModule$Categoria.class
+com\mycompany\cuerpoautoapp\Utilities\ExploradorDeportesModule$Deporte.class
 com\mycompany\cuerpoautoapp\Utilities\NutricionModule$Actividad.class
 com\mycompany\cuerpoautoapp\Utilities\LesionDeportivaModule$Lesion.class
 com\mycompany\cuerpoautoapp\Utilities\LesionDeportivaModule.class
 com\mycompany\cuerpoautoapp\Utilities\CombustibleModule$Combustible.class
 com\mycompany\cuerpoautoapp\Utilities\NutricionModule$PlanNutricional.class
 com\mycompany\cuerpoautoapp\Utilities\RecomendadorDeporteModule$Deporte.class
+com\mycompany\cuerpoautoapp\Utilities\ExploradorDeportesModule.class
 com\mycompany\cuerpoautoapp\Utilities\NutricionModule.class
+com\mycompany\cuerpoautoapp\Utilities\ExploradorDeportesModule$Filtros.class
 com\mycompany\cuerpoautoapp\Utilities\NutricionModule$Objetivo.class
 com\mycompany\cuerpoautoapp\CuerpoAutoApp.class
 com\mycompany\cuerpoautoapp\Utilities\NutricionModule$PlanComidas.class
